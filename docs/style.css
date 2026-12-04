@@ -312,3 +312,13 @@ footer p {
         padding: 8px 12px;
     }
 }
+
+/* Smaller confusion matrix */
+.confusion-matrix-box {
+    max-width: 650px;
+    padding: 12px;
+}
+
+.confusion-matrix-box img {
+    max-height: 380px;
+}
