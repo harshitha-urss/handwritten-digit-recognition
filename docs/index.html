@@ -1,89 +1,251 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <title>Handwritten Digit Recognition Using CNN</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Handwritten Digit Recognition Using CNN</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-  <!-- HERO -->
-  <div class="hero">
-    <h1>Handwritten Digit Recognition Using CNN</h1>
-    <p>Deep Learning-based digit classification using MNIST Dataset</p>
-    <a class="btn" href="https://github.com/harshitha-urss/handwritten-digit-recognition">View Source Code</a>
-  </div>
+    <!-- HERO -->
+    <header class="hero">
+        <div class="hero-content">
 
-  <!-- PROBLEM -->
-  <section>
-    <h2>Problem Statement</h2>
-    <p>
-      Recognizing handwritten digits automatically is a fundamental problem in computer vision.
-      Manual recognition is error-prone and inefficient. This project implements a CNN-based system
-      to accurately classify digits from images.
-    </p>
-  </section>
+            <p class="project-label">DEEP LEARNING / COMPUTER VISION</p>
 
-  <section>
-  <h2>CNN Model Architecture</h2>
-  <ul>
-    <li>Input Layer: 28 × 28 grayscale image</li>
-    <li>Conv2D (32 filters, 3×3) + ReLU</li>
-    <li>MaxPooling (2×2)</li>
-    <li>Conv2D (64 filters, 3×3) + ReLU</li>
-    <li>MaxPooling (2×2)</li>
-    <li>Fully Connected Dense Layer (64 neurons)</li>
-    <li>Output Layer (10 classes using Softmax)</li>
-  </ul>
-</section>
+            <h1>Handwritten Digit Recognition Using CNN</h1>
 
+            <p class="hero-description">
+                Deep Learning-Based Handwritten Digit Classification
+                Using the MNIST Dataset
+            </p>
 
-  <!-- RESULTS IMAGES -->
-  <section>
-    <h2>Training Performance</h2>
-    <img src="training_curves.png">
-  </section>
+            <a class="btn"
+               href="https://github.com/harshitha-urss/handwritten-digit-recognition"
+               target="_blank"
+               rel="noopener noreferrer">
+                View Source Code
+            </a>
 
-  <section>
-    <h2>Predictions</h2>
-    <img src="predictions_example.png">
-  </section>
+        </div>
+    </header>
 
-  <section>
-    <h2>Confusion Matrix</h2>
-    <img src="confusion_matrix.png">
-  </section>
+    <main>
 
-  <!-- TECHNOLOGIES -->
-  <section>
-    <h2>Technologies Used</h2>
-    <div class="tech">
-      Python | TensorFlow | Keras | CNN | MNIST | NumPy | Matplotlib | GitHub
-    </div>
-  </section>
+        <!-- PROBLEM STATEMENT -->
+        <section>
+            <div class="container">
 
-  <!-- RESULTS -->
-  <section>
-    <h2>Results</h2>
-    <p>
-      The CNN model achieved high accuracy in recognizing handwritten digits.
-      It successfully predicts custom handwritten digit images with good confidence.
-    </p>
-  </section>
-  
-  <section>
-  <h2>Project Report</h2>
-  <a class="btn" href="Handwritten_digit.pdf" target="_blank">
-    📄 Download Project Report (PDF)
-  </a>
-</section>
+                <h2>Problem Statement</h2>
 
+                <p>
+                    Recognizing handwritten digits automatically is a
+                    fundamental challenge in computer vision. Manual
+                    recognition can be time-consuming and error-prone.
+                    This project implements a Convolutional Neural Network
+                    (CNN) to classify handwritten digit images using
+                    the MNIST dataset.
+                </p>
 
-  <!-- FOOTER -->
-  <footer>
-    <p>Developed by HARSHITHA M V | AI & ML Engineer</p>
-  </footer>
+            </div>
+        </section>
+
+        <!-- CNN ARCHITECTURE -->
+        <section class="section-alt">
+            <div class="container">
+
+                <h2>CNN Model Architecture</h2>
+
+                <p class="section-description">
+                    The CNN processes 28 × 28 grayscale digit images
+                    through convolutional, pooling and dense layers
+                    to classify them into ten digit categories.
+                </p>
+
+                <div class="architecture-grid">
+
+                    <article class="architecture-card">
+                        <span class="step-number">01</span>
+                        <h3>Input Layer</h3>
+                        <p>28 × 28 grayscale image</p>
+                    </article>
+
+                    <article class="architecture-card">
+                        <span class="step-number">02</span>
+                        <h3>Convolution Layer 1</h3>
+                        <p>Conv2D with 32 filters, 3 × 3 kernel and ReLU activation</p>
+                    </article>
+
+                    <article class="architecture-card">
+                        <span class="step-number">03</span>
+                        <h3>Max Pooling 1</h3>
+                        <p>2 × 2 pooling operation</p>
+                    </article>
+
+                    <article class="architecture-card">
+                        <span class="step-number">04</span>
+                        <h3>Convolution Layer 2</h3>
+                        <p>Conv2D with 64 filters, 3 × 3 kernel and ReLU activation</p>
+                    </article>
+
+                    <article class="architecture-card">
+                        <span class="step-number">05</span>
+                        <h3>Max Pooling 2</h3>
+                        <p>2 × 2 pooling operation</p>
+                    </article>
+
+                    <article class="architecture-card">
+                        <span class="step-number">06</span>
+                        <h3>Dense Layer</h3>
+                        <p>Fully connected layer with 64 neurons</p>
+                    </article>
+
+                    <article class="architecture-card">
+                        <span class="step-number">07</span>
+                        <h3>Output Layer</h3>
+                        <p>Softmax classification across 10 digit classes</p>
+                    </article>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- TRAINING PERFORMANCE -->
+        <section>
+            <div class="container">
+
+                <h2>Training Performance</h2>
+
+                <p class="section-description">
+                    Visualisation of the model's training performance.
+                </p>
+
+                <div class="result-image-box">
+                    <img
+                        src="training_curves.png"
+                        alt="CNN model training and validation performance curves"
+                        loading="lazy">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- PREDICTIONS -->
+        <section class="section-alt">
+            <div class="container">
+
+                <h2>Prediction Examples</h2>
+
+                <p class="section-description">
+                    Example predictions generated by the trained
+                    handwritten digit recognition model.
+                </p>
+
+                <div class="result-image-box">
+                    <img
+                        src="predictions_example.png"
+                        alt="Examples of handwritten digit classification predictions"
+                        loading="lazy">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- CONFUSION MATRIX -->
+        <section>
+            <div class="container">
+
+                <h2>Confusion Matrix</h2>
+
+                <p class="section-description">
+                    Confusion matrix illustrating the classification
+                    performance across the ten digit classes.
+                </p>
+
+                <div class="result-image-box">
+                    <img
+                        src="confusion_matrix.png"
+                        alt="Confusion matrix for handwritten digit recognition"
+                        loading="lazy">
+                </div>
+
+            </div>
+        </section>
+
+        <!-- TECHNOLOGIES -->
+        <section class="section-alt">
+            <div class="container">
+
+                <h2>Technologies Used</h2>
+
+                <div class="tech">
+                    <span>Python</span>
+                    <span>TensorFlow</span>
+                    <span>Keras</span>
+                    <span>CNN</span>
+                    <span>MNIST</span>
+                    <span>NumPy</span>
+                    <span>Matplotlib</span>
+                    <span>GitHub</span>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- RESULTS -->
+        <section>
+            <div class="container">
+
+                <h2>Results and Observations</h2>
+
+                <p>
+                    The CNN model demonstrates handwritten digit
+                    classification using the MNIST dataset. It produces
+                    predictions for digit images and provides a foundation
+                    for evaluating classification performance through
+                    training curves, prediction examples and a confusion matrix.
+                </p>
+
+            </div>
+        </section>
+
+        <!-- PROJECT REPORT -->
+        <section class="section-alt">
+            <div class="container">
+
+                <h2>Project Report</h2>
+
+                <p>
+                    Explore the technical documentation and
+                    implementation details of the project.
+                </p>
+
+                <a class="btn"
+                   href="Handwritten_digit.pdf"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Project Report (PDF)
+                </a>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>Developed by Harshitha M V | AI &amp; ML Engineer</p>
+    </footer>
 
 </body>
 </html>
